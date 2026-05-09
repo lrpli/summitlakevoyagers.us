@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Team | Summit Lake Youth Voyagers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --color-primary: #1a6b3a;
+      --color-secondary: #2980b9;
+      --color-accent: #e8a020;
+      --color-bg: #f8f5f0;
+      --color-bg-alt: #eef4ee;
+      --color-text: #1c2b1c;
+      --color-text-light: #5a6b5a;
+      --color-top-bar: #0f3d22;
+      --color-top-bar-text: #d4edda;
+      --color-nav: #1a6b3a;
+      --color-nav-text: #ffffff;
+      --font-heading: 'Playfair Display', Georgia, serif;
+      --font-body: 'Nunito', system-ui, sans-serif;
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 20px rgba(0,0,0,0.12);
+      --shadow-lg: 0 8px 40px rgba(0,0,0,0.16);
+      --radius: 12px;
+      --radius-lg: 20px;
+      --transition: 0.3s ease;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); background: var(--color-bg); color: var(--color-text); line-height: 1.7; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    h1, h2, h3, h4 { font-family: var(--font-heading); line-height: 1.2; }
+    :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+
+    .top-bar { background: var(--color-top-bar); color: var(--color-top-bar-text); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.03em; padding: 0.45rem 1.5rem; display: flex; justify-content: center; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+    .top-bar a { color: var(--color-top-bar-text); transition: opacity var(--transition); }
+    .top-bar a:hover { opacity: 0.8; }
+    .top-bar .divider { opacity: 0.4; }
+
+    .site-nav { background: var(--color-nav); position: sticky; top: 0; z-index: 1000; box-shadow: var(--shadow-md); }
+    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+    .nav-brand { font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; color: var(--color-nav-text); display: flex; align-items: center; gap: 0.5rem; }
+    .nav-brand .brand-icon { width: 36px; height: 36px; background: var(--color-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
+    .nav-links { display: flex; align-items: center; gap: 0.25rem; }
+    .nav-links a { color: var(--color-nav-text); font-size: 0.88rem; font-weight: 700; padding: 0.5rem 0.85rem; border-radius: 6px; transition: background var(--transition); letter-spacing: 0.02em; }
+    .nav-links a:hover { background: rgba(255,255,255,0.15); }
+    .nav-links a.active { background: var(--color-accent); color: var(--color-text); }
+    .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; background: none; border: none; }
+    .nav-hamburger span { display: block; width: 24px; height: 2px; background: var(--color-nav-text); transition: var(--transition); border-radius: 2px; }
+    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
+    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    @media (max-width: 768px) {
+      .nav-hamburger { display: flex; }
+      .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--color-nav); flex-direction: column; padding: 1rem 1.5rem 1.5rem; gap: 0.25rem; box-shadow: var(--shadow-md); }
+      .nav-links.open { display: flex; }
+      .nav-links a { width: 100%; text-align: left; padding: 0.75rem 1rem; }
+    }
+
+    .site-footer { background: var(--color-top-bar); color: var(--color-top-bar-text); padding: 3rem 1.5rem 1.5rem; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2.5rem; }
+    .footer-brand h3 { font-family: var(--font-heading); font-size: 1.25rem; color: #fff; margin-bottom: 0.5rem; }
+    .footer-brand p { font-size: 0.88rem; opacity: 0.75; line-height: 1.6; }
+    .footer-col h4 { font-family: var(--font-heading); font-size: 0.95rem; color: var(--color-accent); margin-bottom: 1rem; }
+    .footer-col ul li { margin-bottom: 0.5rem; }
+    .footer-col ul li a { font-size: 0.88rem; opacity: 0.75; transition: opacity var(--transition); }
+    .footer-col ul li a:hover { opacity: 1; }
+    .social-links { display: flex; gap: 0.75rem; margin-top: 0.5rem; }
+    .social-links a { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.12); display: flex; align-items: center; justify-content: center; font-size: 0.9rem; transition: background var(--transition); }
+    .social-links a:hover { background: var(--color-accent); color: var(--color-text); }
+    .footer-bottom { max-width: 1200px; margin: 2rem auto 0; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.12); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; font-size: 0.8rem; opacity: 0.6; }
+    @media (max-width: 768px) { .footer-inner { grid-template-columns: 1fr; } .footer-bottom { justify-content: center; text-align: center; } }
+
+    .fade-in { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .fade-in.delay-1 { transition-delay: 0.1s; }
+    .fade-in.delay-2 { transition-delay: 0.2s; }
+    .fade-in.delay-3 { transition-delay: 0.3s; }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+    .section-label { font-family: var(--font-body); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 0.75rem; }
+    .section-title { font-size: clamp(1.8rem, 4vw, 2.8rem); color: var(--color-primary); margin-bottom: 1rem; }
+    .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.85rem 1.75rem; border-radius: 50px; font-family: var(--font-body); font-size: 0.95rem; font-weight: 800; cursor: pointer; transition: transform var(--transition), box-shadow var(--transition); border: none; }
+    .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .btn-primary { background: var(--color-accent); color: var(--color-text); }
+
+    /* PAGE HERO */
+    .page-hero { background: linear-gradient(150deg, #0f3d22 0%, #1a6b3a 60%, #2980b9 100%); padding: 5rem 1.5rem 6rem; position: relative; overflow: hidden; }
+    .page-hero::after { content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 80px; background: var(--color-bg); clip-path: ellipse(55% 100% at 50% 100%); }
+    .page-hero-inner { max-width: 800px; margin: 0 auto; text-align: center; position: relative; z-index: 1; }
+    .page-hero .section-label { color: var(--color-accent); }
+    .page-hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); color: #fff; margin-bottom: 1rem; }
+    .page-hero p { font-size: 1.1rem; color: rgba(255,255,255,0.8); line-height: 1.75; }
+
+    /* TEAM SECTION */
+    .team-section {
+      padding: 5rem 1.5rem;
+      background: var(--color-bg);
+    }
+    .team-header { max-width: 1200px; margin: 0 auto 3.5rem; }
+    .team-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.75rem;
+    }
+    @media (max-width: 1024px) { .team-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .team-grid { grid-template-columns: 1fr; } }
+
+    .team-card {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+      transition: transform var(--transition), box-shadow var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+    .team-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+
+    .card-top {
+      padding: 2.5rem 1.5rem 1.5rem;
+      position: relative;
+    }
+    .card-top::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 80px;
+    }
+    .team-card:nth-child(1) .card-top::before { background: linear-gradient(135deg, #0f3d22, #1a6b3a); }
+    .team-card:nth-child(2) .card-top::before { background: linear-gradient(135deg, #1565a8, #2980b9); }
+    .team-card:nth-child(3) .card-top::before { background: linear-gradient(135deg, #0a5744, #117a65); }
+    .team-card:nth-child(4) .card-top::before { background: linear-gradient(135deg, #7d2e8b, #9b59b6); }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 700;
+      color: #fff;
+      border: 4px solid #fff;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      z-index: 1;
+    }
+    .team-card:nth-child(1) .avatar { background: #1a6b3a; }
+    .team-card:nth-child(2) .avatar { background: #2980b9; }
+    .team-card:nth-child(3) .avatar { background: #117a65; }
+    .team-card:nth-child(4) .avatar { background: #9b59b6; }
+
+    .member-name {
+      font-size: 1.15rem;
+      color: var(--color-text);
+      margin-bottom: 0.25rem;
+    }
+    .member-role {
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      margin-bottom: 0;
+    }
+    .card-bottom {
+      padding: 1.25rem 1.5rem 2rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      border-top: 1px solid rgba(0,0,0,0.06);
+    }
+    .member-bio {
+      font-size: 0.88rem;
+      color: var(--color-text-light);
+      line-height: 1.75;
+      flex: 1;
+    }
+    .member-contact {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--color-primary);
+    }
+    .member-contact a { color: var(--color-primary); transition: color var(--transition); }
+    .member-contact a:hover { color: var(--color-secondary); }
+
+    /* VOLUNTEER SECTION */
+    .volunteer-section {
+      background: var(--color-bg-alt);
+      padding: 5rem 1.5rem;
+    }
+    .volunteer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .volunteer-text h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); color: var(--color-primary); margin-bottom: 1rem; }
+    .volunteer-text p { font-size: 1rem; color: var(--color-text-light); line-height: 1.8; margin-bottom: 1.25rem; }
+    .volunteer-roles {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .role-item {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .role-icon {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    .role-icon.green { background: #e8f5ec; }
+    .role-icon.blue { background: #e3f2fd; }
+    .role-icon.amber { background: #fef3e0; }
+    .role-text h4 { font-size: 0.95rem; color: var(--color-text); margin-bottom: 0.1rem; }
+    .role-text p { font-size: 0.83rem; color: var(--color-text-light); }
+    @media (max-width: 768px) { .volunteer-inner { grid-template-columns: 1fr; } }
+
+    /* CTA BAND */
+    .cta-band { background: linear-gradient(135deg, #0f3d22, #1a6b3a); padding: 4rem 1.5rem; text-align: center; }
+    .cta-band h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); color: #fff; margin-bottom: 0.75rem; }
+    .cta-band p { font-size: 1.05rem; color: rgba(255,255,255,0.8); max-width: 600px; margin: 0 auto 2rem; }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <a href="mailto:info@summitlakevoyagers.us">✉ info@summitlakevoyagers.us</a>
+    <span class="divider">|</span>
+    <a href="https://summitlakevoyagers.us" target="_blank">🌐 summitlakevoyagers.us</a>
+  </div>
+
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-icon" aria-hidden="true">⛵</span>
+        Summit Lake Youth Voyagers
+      </a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="projects.html">Programs</a></li>
+        <li><a href="team.html" class="active">Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-inner">
+        <p class="section-label fade-in">The People Behind the Paddles</p>
+        <h1 id="page-title" class="fade-in delay-1">Our Team</h1>
+        <p class="fade-in delay-2">Small but mighty — a dedicated crew of educators, outdoorspeople, and community builders united by a belief that every Akron kid deserves the water.</p>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team-section" aria-labelledby="team-heading">
+      <div class="team-header">
+        <p class="section-label fade-in">Staff</p>
+        <h2 class="section-title fade-in delay-1" id="team-heading">Meet the Voyagers Team</h2>
+        <p class="fade-in delay-2" style="color:var(--color-text-light);font-size:1.05rem;max-width:580px;">Our small, passionate staff brings together expertise in outdoor education, environmental science, and community organizing — all rooted in deep love for Summit Lake and Akron's youth.</p>
+      </div>
+      <div class="team-grid">
+
+        <!-- JOSEPH HEINDEL -->
+        <article class="team-card fade-in" aria-labelledby="member1-name">
+          <div class="card-top">
+            <div class="avatar" aria-label="Joseph Heindel initials">JH</div>
+            <h3 class="member-name" id="member1-name">Joseph Heindel</h3>
+            <p class="member-role">Executive Director &amp; Founder</p>
+          </div>
+          <div class="card-bottom">
+            <p class="member-bio">An Akron native and lifelong outdoorsman, Joseph founded Summit Lake Youth Voyagers in 2019 after years of watching the lake go unused by the city's youth. He holds certifications in ACA kayak instruction and wilderness first aid. Before SLYV, he spent a decade leading youth programs for the Summit County Metro Parks. Joseph believes that access to nature is a social justice issue — and he's built an organization around that conviction.</p>
+            <p class="member-contact"><a href="mailto:info@summitlakevoyagers.us">info@summitlakevoyagers.us</a></p>
+          </div>
+        </article>
+
+        <!-- PROGRAM DIRECTOR -->
+        <article class="team-card fade-in delay-1" aria-labelledby="member2-name">
+          <div class="card-top">
+            <div class="avatar" aria-label="Maya Robinson initials">MR</div>
+            <h3 class="member-name" id="member2-name">Maya Robinson</h3>
+            <p class="member-role">Program Director</p>
+          </div>
+          <div class="card-bottom">
+            <p class="member-bio">Maya oversees the design and delivery of all four SLYV programs, from the Voyager Paddling Academy to Community Flotillas. She brings seven years of experience in youth development nonprofits and a background in outdoor recreation management. A competitive canoeist in college, Maya is as comfortable in the water as she is building curricula. She is passionate about trauma-informed approaches to outdoor education and creating programs that truly meet youth where they are.</p>
+            <p class="member-contact"><a href="mailto:info@summitlakevoyagers.us">info@summitlakevoyagers.us</a></p>
+          </div>
+        </article>
+
+        <!-- ENVIRONMENTAL EDUCATOR -->
+        <article class="team-card fade-in delay-2" aria-labelledby="member3-name">
+          <div class="card-top">
+            <div class="avatar" aria-label="Darnell Okafor initials">DO</div>
+            <h3 class="member-name" id="member3-name">Darnell Okafor</h3>
+            <p class="member-role">Environmental Educator</p>
+          </div>
+          <div class="card-bottom">
+            <p class="member-bio">Darnell leads the Lake Stewards Program, bringing genuine scientific rigor to what could easily be "just a cleanup day." He holds a B.S. in Environmental Science from the University of Akron and spent three years with the Cuyahoga Valley National Park's education team before joining SLYV. Darnell makes water quality data exciting — a rare gift. He believes young people become stewards of places they know deeply, and he makes sure they know Summit Lake deeply.</p>
+            <p class="member-contact"><a href="mailto:info@summitlakevoyagers.us">info@summitlakevoyagers.us</a></p>
+          </div>
+        </article>
+
+        <!-- COMMUNITY OUTREACH COORDINATOR -->
+        <article class="team-card fade-in delay-3" aria-labelledby="member4-name">
+          <div class="card-top">
+            <div class="avatar" aria-label="Priya Nair initials">PN</div>
+            <h3 class="member-name" id="member4-name">Priya Nair</h3>
+            <p class="member-role">Community Outreach Coordinator</p>
+          </div>
+          <div class="card-bottom">
+            <p class="member-bio">Priya is the reason Akron families know Summit Lake Youth Voyagers exists. As our Community Outreach Coordinator, she manages school and neighborhood partnerships, coordinates Community Flotilla events, and ensures our programs reach the families who need them most. Priya grew up in Akron and is deeply embedded in community networks across the city. She also coordinates our scholarship program, quietly making sure financial barriers never keep a young person off the water.</p>
+            <p class="member-contact"><a href="mailto:info@summitlakevoyagers.us">info@summitlakevoyagers.us</a></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- VOLUNTEER -->
+    <section class="volunteer-section" aria-labelledby="volunteer-heading">
+      <div class="volunteer-inner">
+        <div class="volunteer-text fade-in">
+          <p class="section-label">Join the Crew</p>
+          <h2 id="volunteer-heading">Volunteer with Summit Lake Youth Voyagers</h2>
+          <p>Our small staff team is supported by a network of dedicated volunteers who show up every week to help kids onto kayaks, clean shorelines, and build something special together. We'd love to have you.</p>
+          <p>Whether you have an hour or a whole season to give, there's a role for you at SLYV.</p>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:0.5rem;">Get in Touch →</a>
+        </div>
+        <div class="volunteer-roles fade-in delay-1">
+          <div class="role-item">
+            <div class="role-icon green" aria-hidden="true">🛶</div>
+            <div class="role-text">
+              <h4>Paddle Assist Volunteer</h4>
+              <p>Help youth get in, stay safe, and develop confidence on the water during program sessions.</p>
+            </div>
+          </div>
+          <div class="role-item">
+            <div class="role-icon blue" aria-hidden="true">📋</div>
+            <div class="role-text">
+              <h4>Program Support Volunteer</h4>
+              <p>Assist with registration, equipment setup, and logistics at programs and community events.</p>
+            </div>
+          </div>
+          <div class="role-item">
+            <div class="role-icon amber" aria-hidden="true">🌿</div>
+            <div class="role-text">
+              <h4>Stewardship Volunteer</h4>
+              <p>Join Lake Stewards shoreline cleanup and habitat restoration events — no science background required.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band" aria-labelledby="cta-heading">
+      <div class="container">
+        <h2 id="cta-heading" class="fade-in">Have Questions for Our Team?</h2>
+        <p class="fade-in delay-1">We're a friendly bunch. Reach out anytime — we respond to every message.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;" class="fade-in delay-2">
+          <a href="contact.html" class="btn btn-primary">Contact Us</a>
+          <a href="projects.html" class="btn" style="background:rgba(255,255,255,0.15);color:#fff;border:2px solid rgba(255,255,255,0.4);">Our Programs →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Summit Lake Youth Voyagers</h3>
+        <p>Connecting Akron youth with the natural world through paddling, exploration, and environmental stewardship.</p>
+        <p style="margin-top:0.75rem;font-size:0.8rem;opacity:0.6;">EIN: 99-3528132 &nbsp;·&nbsp; 501(c)(3) Nonprofit</p>
+        <div class="social-links" style="margin-top:1.25rem;" aria-label="Social media links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mission.html">Mission &amp; Values</a></li>
+          <li><a href="history.html">Our History</a></li>
+          <li><a href="projects.html">Programs</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@summitlakevoyagers.us">info@summitlakevoyagers.us</a></li>
+          <li><a href="tel:3305550190">(330) 555-0190</a></li>
+          <li style="opacity:0.75;font-size:0.88rem;line-height:1.6;">4240 Paxton Rd<br>Akron, OH 44321</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 Summit Lake Youth Voyagers. All rights reserved.</span>
+      <span>Akron, Ohio &nbsp;·&nbsp; summitlakevoyagers.us</span>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      const open = hamburger.classList.toggle('open');
+      navLinks.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', open);
+    });
+    const fadeEls = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.1 });
+    fadeEls.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
