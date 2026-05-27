@@ -153,32 +153,12 @@
 
     /* MAP PLACEHOLDER */
     .map-placeholder {
-      background: linear-gradient(135deg, #d4e8dc, #c6dde6);
       border-radius: var(--radius-lg);
       height: 220px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 0.75rem;
-      color: var(--color-text-light);
-      font-weight: 600;
-      font-size: 0.9rem;
-      border: 2px dashed rgba(26,107,58,0.2);
       position: relative;
       overflow: hidden;
-    }
-    .map-placeholder::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: repeating-linear-gradient(
-        45deg,
-        transparent,
-        transparent 20px,
-        rgba(26,107,58,0.04) 20px,
-        rgba(26,107,58,0.04) 40px
-      );
+      padding: 0;
+      border: none;
     }
     .map-pin {
       font-size: 2.5rem;
@@ -387,11 +367,11 @@
           </div>
 
           <!-- MAP PLACEHOLDER -->
-          <div class="map-placeholder" role="img" aria-label="Map placeholder showing Summit Lake area, Akron OH">
-            <div class="map-pin" aria-hidden="true">📍</div>
-            <div class="map-label">
-              <strong style="color:var(--color-text);">Summit Lake, Akron OH</strong><br>
-              4240 Paxton Rd, Akron, OH 44321
+          <div class="map-placeholder" role="img" aria-label="Summit Lake, Akron OH">
+            <img src="https://images.unsplash.com/photo-1532274402911-5a369e4c4bb5?w=600&h=220&fit=crop&q=80" alt="Summit Lake shoreline, Akron Ohio" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:var(--radius-lg);">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(0,0,0,0.6),transparent);padding:1rem 1.25rem;border-radius:0 0 var(--radius-lg) var(--radius-lg);">
+              <strong style="color:#fff;font-size:0.9rem;">Summit Lake, Akron OH</strong><br>
+              <span style="color:rgba(255,255,255,0.8);font-size:0.8rem;">4240 Paxton Rd, Akron, OH 44321</span>
             </div>
           </div>
         </div>
