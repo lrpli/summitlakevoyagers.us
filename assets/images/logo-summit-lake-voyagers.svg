@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Summit Lake Youth Voyagers Logo</title>
+  <desc id="desc">A mountain, lake waves, and paddle emblem for Summit Lake Youth Voyagers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f4e67"/>
+      <stop offset="55%" stop-color="#197a8f"/>
+      <stop offset="100%" stop-color="#4ca67f"/>
+    </linearGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#edf6f2"/>
+      <stop offset="100%" stop-color="#bfd8cf"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d9f5ff"/>
+      <stop offset="100%" stop-color="#84d3e7"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#083746" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="18" y="18" width="284" height="284" rx="86" fill="url(#bg)"/>
+  <circle cx="236" cy="92" r="28" fill="#ffd57a" opacity="0.95"/>
+
+  <path d="M62 194 L134 108 L174 156 L214 120 L258 194 Z" fill="url(#peak)" opacity="0.96"/>
+  <path d="M78 212 C108 198 142 200 170 214 C198 228 230 226 252 214" fill="none" stroke="url(#water)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M70 236 C98 222 134 224 164 238 C196 252 228 250 250 238" fill="none" stroke="url(#water)" stroke-width="10" stroke-linecap="round" opacity="0.88"/>
+
+  <g transform="translate(154 175) rotate(-28)" filter="url(#softShadow)">
+    <rect x="-7" y="-68" width="14" height="132" rx="7" fill="#f6f1e6"/>
+    <path d="M-26 -74 C-44 -62 -44 -36 -26 -24 L-8 -16 L-8 -82 Z" fill="#f6f1e6"/>
+    <path d="M26 74 C44 62 44 36 26 24 L8 16 L8 82 Z" fill="#f6f1e6"/>
+  </g>
+
+  <rect x="18" y="18" width="284" height="284" rx="86" fill="none" stroke="#f5fbff" stroke-opacity="0.3" stroke-width="4"/>
+</svg>

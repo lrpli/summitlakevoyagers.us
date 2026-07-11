@@ -48,7 +48,7 @@
     .site-nav { background: var(--color-nav); position: sticky; top: 0; z-index: 1000; box-shadow: var(--shadow-md); }
     .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
     .nav-brand { font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; color: var(--color-nav-text); display: flex; align-items: center; gap: 0.5rem; }
-    .nav-brand .brand-icon { width: 36px; height: 36px; background: var(--color-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
+    .nav-brand .brand-logo { width: 38px; height: 38px; display: block; flex-shrink: 0; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.18)); }
     .nav-links { display: flex; align-items: center; gap: 0.25rem; }
     .nav-links a { color: var(--color-nav-text); font-size: 0.88rem; font-weight: 700; padding: 0.5rem 0.85rem; border-radius: 6px; transition: background var(--transition); letter-spacing: 0.02em; }
     .nav-links a:hover { background: rgba(255,255,255,0.15); }
@@ -70,6 +70,7 @@
     .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2.5rem; }
     .footer-brand h3 { font-family: var(--font-heading); font-size: 1.25rem; color: #fff; margin-bottom: 0.5rem; }
     .footer-brand p { font-size: 0.88rem; opacity: 0.75; line-height: 1.6; }
+    .footer-brand-logo { width: 64px; height: 64px; border-radius: 18px; margin-bottom: 0.9rem; display: block; box-shadow: 0 10px 22px rgba(0,0,0,0.25); }
     .footer-col h4 { font-family: var(--font-heading); font-size: 0.95rem; color: var(--color-accent); margin-bottom: 1rem; letter-spacing: 0.04em; }
     .footer-col ul li { margin-bottom: 0.5rem; }
     .footer-col ul li a { font-size: 0.88rem; opacity: 0.75; transition: opacity var(--transition); }
@@ -271,7 +272,7 @@
   <nav class="site-nav" role="navigation" aria-label="Main navigation">
     <div class="nav-inner">
       <a href="index.html" class="nav-brand">
-        <span class="brand-icon" aria-hidden="true">⛵</span>
+        <img class="brand-logo" src="assets/images/logo-summit-lake-voyagers.svg" alt="" aria-hidden="true">
         Summit Lake Youth Voyagers
       </a>
       <button class="nav-hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
@@ -320,7 +321,7 @@
           <a href="projects.html" class="btn btn-primary" style="margin-top:0.5rem;">See Our Programs →</a>
         </div>
         <div class="vision-graphic fade-in delay-2" aria-hidden="true">
-          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop&q=80" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.9;border-radius:20px;">
+          <img src="assets/images/photo-mission-mountain.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.9;border-radius:20px;">
         </div>
       </div>
     </section>
@@ -377,6 +378,7 @@
   <footer class="site-footer" role="contentinfo">
     <div class="footer-inner">
       <div class="footer-brand">
+        <img class="footer-brand-logo" src="assets/images/logo-summit-lake-voyagers.svg" alt="Summit Lake Youth Voyagers logo">
         <h3>Summit Lake Youth Voyagers</h3>
         <p>Connecting Akron youth with the natural world through paddling, exploration, and environmental stewardship.</p>
         <p style="margin-top:0.75rem;font-size:0.8rem;opacity:0.6;">EIN: 99-3528132 &nbsp;·&nbsp; 501(c)(3) Nonprofit</p>

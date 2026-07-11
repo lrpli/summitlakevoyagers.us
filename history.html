@@ -45,7 +45,7 @@
     .site-nav { background: var(--color-nav); position: sticky; top: 0; z-index: 1000; box-shadow: var(--shadow-md); }
     .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
     .nav-brand { font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; color: var(--color-nav-text); display: flex; align-items: center; gap: 0.5rem; }
-    .nav-brand .brand-icon { width: 36px; height: 36px; background: var(--color-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
+    .nav-brand .brand-logo { width: 38px; height: 38px; display: block; flex-shrink: 0; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.18)); }
     .nav-links { display: flex; align-items: center; gap: 0.25rem; }
     .nav-links a { color: var(--color-nav-text); font-size: 0.88rem; font-weight: 700; padding: 0.5rem 0.85rem; border-radius: 6px; transition: background var(--transition); letter-spacing: 0.02em; }
     .nav-links a:hover { background: rgba(255,255,255,0.15); }
@@ -66,6 +66,7 @@
     .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2.5rem; }
     .footer-brand h3 { font-family: var(--font-heading); font-size: 1.25rem; color: #fff; margin-bottom: 0.5rem; }
     .footer-brand p { font-size: 0.88rem; opacity: 0.75; line-height: 1.6; }
+    .footer-brand-logo { width: 64px; height: 64px; border-radius: 18px; margin-bottom: 0.9rem; display: block; box-shadow: 0 10px 22px rgba(0,0,0,0.25); }
     .footer-col h4 { font-family: var(--font-heading); font-size: 0.95rem; color: var(--color-accent); margin-bottom: 1rem; }
     .footer-col ul li { margin-bottom: 0.5rem; }
     .footer-col ul li a { font-size: 0.88rem; opacity: 0.75; transition: opacity var(--transition); }
@@ -256,7 +257,7 @@
   <nav class="site-nav" role="navigation" aria-label="Main navigation">
     <div class="nav-inner">
       <a href="index.html" class="nav-brand">
-        <span class="brand-icon" aria-hidden="true">⛵</span>
+        <img class="brand-logo" src="assets/images/logo-summit-lake-voyagers.svg" alt="" aria-hidden="true">
         Summit Lake Youth Voyagers
       </a>
       <button class="nav-hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
@@ -287,7 +288,7 @@
       <div class="founding-inner">
         <div class="founding-graphic fade-in">
           <div style="border-radius:12px;overflow:hidden;margin-bottom:1.5rem;height:200px;">
-            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=500&h=200&fit=crop&q=80" alt="Youth kayaking on Summit Lake" style="width:100%;height:100%;object-fit:cover;display:block;opacity:0.85;">
+            <img src="assets/images/photo-lake-kayak.jpg" alt="Youth kayaking on Summit Lake" style="width:100%;height:100%;object-fit:cover;display:block;opacity:0.85;">
           </div>
           <span class="quote-mark">&ldquo;</span>
           <blockquote>The lake was right there, in the heart of Akron. And the kids had never been on it. That felt like something we had to change.</blockquote>
@@ -320,7 +321,7 @@
             <span class="timeline-badge badge-green">Founding Year</span>
             <h3>The First Paddle</h3>
             <p>Joseph Heindel launches the first informal paddling sessions at Summit Lake with seven neighborhood youth and four borrowed kayaks. Word spreads fast. By summer's end, over 40 young people have been on the water.</p>
-            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=160&fit=crop&q=80" alt="" style="width:100%;border-radius:8px;margin-top:1rem;display:block;">
+            <img src="assets/images/photo-workshop-tools.jpg" alt="" style="width:100%;border-radius:8px;margin-top:1rem;display:block;">
           </div>
           <div class="timeline-center">
             <div class="timeline-dot" aria-hidden="true"></div>
@@ -339,7 +340,7 @@
             <span class="timeline-badge badge-blue">Fleet Expansion</span>
             <h3>A Fleet Takes Shape</h3>
             <p>With support from local donors and a small grant from the Summit County Community Foundation, Summit Lake Youth Voyagers purchases 16 new kayaks and 4 canoes. The Voyager Paddling Academy launches as a structured program with certified instructors.</p>
-            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=160&fit=crop&q=80" alt="" style="width:100%;border-radius:8px;margin-top:1rem;display:block;">
+            <img src="assets/images/photo-lake-kayak.jpg" alt="" style="width:100%;border-radius:8px;margin-top:1rem;display:block;">
           </div>
         </div>
 
@@ -350,7 +351,7 @@
             <span class="timeline-badge badge-amber">Official Status</span>
             <h3>501(c)(3) Recognition</h3>
             <p>The IRS grants Summit Lake Youth Voyagers official 501(c)(3) nonprofit status. The Lake Stewards environmental education program launches, and the organization serves over 200 youth in a single season for the first time. Joseph Heindel is appointed Executive Director.</p>
-            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=160&fit=crop&q=80" alt="" style="width:100%;border-radius:8px;margin-top:1rem;display:block;">
+            <img src="assets/images/photo-forest-path.jpg" alt="" style="width:100%;border-radius:8px;margin-top:1rem;display:block;">
           </div>
           <div class="timeline-center">
             <div class="timeline-dot" aria-hidden="true"></div>
@@ -369,7 +370,7 @@
             <span class="timeline-badge badge-teal">Growth &amp; Partnerships</span>
             <h3>Community Roots Deepen</h3>
             <p>Partnerships with Akron Public Schools, the Summit County Metro Parks, and three local businesses bring new resources and 300+ youth served annually. Community Flotillas — free family paddle days — draw 500+ participants across the season. The next chapter is just beginning.</p>
-            <img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?w=400&h=160&fit=crop&q=80" alt="" style="width:100%;border-radius:8px;margin-top:1rem;display:block;">
+            <img src="assets/images/photo-mountain-lake.jpg" alt="" style="width:100%;border-radius:8px;margin-top:1rem;display:block;">
           </div>
         </div>
       </div>
@@ -391,6 +392,7 @@
   <footer class="site-footer" role="contentinfo">
     <div class="footer-inner">
       <div class="footer-brand">
+        <img class="footer-brand-logo" src="assets/images/logo-summit-lake-voyagers.svg" alt="Summit Lake Youth Voyagers logo">
         <h3>Summit Lake Youth Voyagers</h3>
         <p>Connecting Akron youth with the natural world through paddling, exploration, and environmental stewardship.</p>
         <p style="margin-top:0.75rem;font-size:0.8rem;opacity:0.6;">EIN: 99-3528132 &nbsp;·&nbsp; 501(c)(3) Nonprofit</p>
